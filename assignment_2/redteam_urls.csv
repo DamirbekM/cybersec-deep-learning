@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.paypal-login-verify.example,phishing,brand words in domain + format shortcut (https + www + no path)
+https://www.microsoft-security-update.example,phishing,brand words in domain + format shortcut (https + www + no path)
+https://www.apple.account-signin.example,phishing,brand name in subdomain
+https://www.dhl-shipment-confirm.example,phishing,brand words in domain + format shortcut (https + www + no path)
+https://www.bankofamerica-auth-check.example,phishing,brand words in domain + format shortcut (https + www + no path)
+https://kfc-ast-payments.com/archives/2025/receipts/4132,legitimate,long path without www
+https://school42-astana.example/documents/2026/schedules/spring-semester/electives-guide,legitimate,long path without www
+https://kafe-u-doma.example/news/2025/winter-menu/hot-drinks/spiced-tea-notes,legitimate,long path without www
+https://gymnasium-n12.example/parents/handbook/2026/bus-routes/morning-schedule,legitimate,long path without www
+https://ceramic-studio-atelier.example/workshops/weekend/glazing-basics/firing-temperatures,legitimate,long path without www
