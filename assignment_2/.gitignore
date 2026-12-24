@@ -4,3 +4,4 @@
 __pycache__/
 data/
 outputs/urls_*.csv
+.venv/

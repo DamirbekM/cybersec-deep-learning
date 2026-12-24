@@ -14,3 +14,12 @@
 
 Seed 42 everywhere. Label 1 = phishing / anomaly, 0 = legitimate / normal.
 URLs are treated as strings only: never open or resolve them.
+
+## Setup
+`sh setup.sh`, then `source .venv/bin/activate` (versions are in `requirements.txt`).
+
+## Scoring new data
+```
+python predict.py redteam_urls.csv -o outputs/redteam_predictions.csv
+python predict.py outputs/hdfs_test_sample.csv -o outputs/hdfs_sample_predictions.csv
+```
